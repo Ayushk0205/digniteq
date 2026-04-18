@@ -1,0 +1,469 @@
+.container {
+  min-height: 100vh;
+  background-color: #111111;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 4rem;
+  background-color: #111111;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logoIcon {
+  background-color: #d4f74d;
+  color: #111;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  border-radius: 4px;
+}
+
+.logoText {
+  font-family: var(--font-outfit);
+  font-weight: 800;
+  font-size: 1.5rem;
+}
+
+.navLinks {
+  display: flex;
+  gap: 3rem;
+  font-family: var(--font-inter);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.navCta {
+  background-color: #d4f74d;
+  color: #111;
+  padding: 0.75rem 1.5rem;
+  border-radius: 2rem;
+  font-family: var(--font-inter);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.heroSection {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 8rem 4rem;
+  background-color: #d4f74d; /* Lime green background for the hero */
+  color: #111111; /* Dark text */
+}
+
+.heroSublabel {
+  font-family: var(--font-inter);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+
+.heroTitle {
+  font-family: var(--font-outfit);
+  font-size: 5.5rem;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  max-width: 1200px;
+  margin: 0 auto 2.5rem;
+}
+
+.heroText {
+  font-family: var(--font-inter);
+  font-size: 1.4rem;
+  line-height: 1.6;
+  opacity: 0.8;
+  max-width: 900px;
+  margin: 0 auto 3rem;
+  font-weight: 500;
+}
+
+.heroCta {
+  background-color: #111111;
+  color: #d4f74d;
+  padding: 1.2rem 3rem;
+  border-radius: 50px;
+  font-family: var(--font-inter);
+  font-weight: 700;
+  font-size: 1.2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.heroCta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+@media (max-width: 1024px) {
+  .heroTitle {
+    font-size: 4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav {
+    padding: 1.5rem 2rem;
+  }
+  
+  .navLinks {
+    display: none;
+  }
+  
+  .heroSection {
+    padding: 6rem 2rem;
+  }
+  
+  .heroTitle {
+    font-size: 3rem;
+  }
+  
+  .heroText {
+    font-size: 1.1rem;
+  }
+}
+
+/* What We Actually Do Section (Dark Theme) */
+.whatWeDoSection {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 8rem 4rem;
+}
+
+.whatWeDoHeader {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 6rem;
+}
+
+.whatWeDoTitle {
+  font-family: var(--font-outfit);
+  font-size: 3.5rem;
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.whatWeDoSubtitle {
+  font-family: var(--font-inter);
+  font-size: 1.2rem;
+  line-height: 1.6;
+  opacity: 0.8;
+  font-weight: 500;
+}
+
+.whatWeDoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.whatWeDoCard {
+  background-color: #1a1a1a;
+  border-radius: 24px;
+  padding: 3.5rem 3rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.whatWeDoCard:hover {
+  transform: translateY(-5px);
+  border-color: rgba(212, 247, 77, 0.3); /* Lime hover */
+  background-color: #222;
+}
+
+.cardHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.cardNumber {
+  font-family: var(--font-outfit);
+  font-size: 5rem;
+  font-weight: 900;
+  color: #d4f74d;
+  opacity: 0.3;
+  line-height: 0.8;
+}
+
+.cardLabel {
+  font-family: var(--font-inter);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ffffff;
+  opacity: 0.6;
+}
+
+.cardContent {
+  position: relative;
+  z-index: 2;
+}
+
+.cardTitle {
+  font-family: var(--font-outfit);
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+
+.cardDesc {
+  font-family: var(--font-inter);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  opacity: 0.7;
+}
+
+@media (max-width: 900px) {
+  .whatWeDoGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .whatWeDoTitle {
+    font-size: 2.5rem;
+  }
+  
+  .whatWeDoSection {
+    padding: 6rem 2rem;
+  }
+  
+  .whatWeDoCard {
+    padding: 2.5rem;
+  }
+}
+
+/* How We Work Section (Lime Theme) */
+.howWeWorkSection {
+  background-color: #d4f74d;
+  color: #111111;
+  padding: 10rem 4rem;
+}
+
+.howWeWorkHeader {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 5rem;
+}
+
+.howWeWorkTitle {
+  font-family: var(--font-outfit);
+  font-size: 3.5rem;
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.howWeWorkGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.howWeWorkCard {
+  background-color: #111111;
+  color: #ffffff;
+  border-radius: 24px;
+  padding: 4rem 3rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.howWeWorkCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+}
+
+.workIcon {
+  font-size: 3.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.workTitle {
+  font-family: var(--font-outfit);
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #d4f74d;
+}
+
+.workDesc {
+  font-family: var(--font-inter);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  opacity: 0.85;
+}
+
+@media (max-width: 1024px) {
+  .howWeWorkGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .howWeWorkGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .howWeWorkTitle {
+    font-size: 2.5rem;
+  }
+  
+  .howWeWorkSection {
+    padding: 6rem 2rem;
+  }
+  
+  .howWeWorkCard {
+    padding: 3rem 2rem;
+  }
+}
+
+/* Let's Work Together CTA Section (Dark Theme) */
+.ctaSectionDark {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 10rem 4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.ctaContainer {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+
+.ctaSublabel {
+  font-family: var(--font-inter);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #d4f74d;
+  letter-spacing: 0.1em;
+}
+
+.ctaTitle {
+  font-family: var(--font-outfit);
+  font-size: 3.5rem;
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.ctaText {
+  font-family: var(--font-inter);
+  font-size: 1.3rem;
+  line-height: 1.7;
+  opacity: 0.8;
+  max-width: 800px;
+  margin-bottom: 1rem;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ctaPrimary {
+  background-color: #d4f74d;
+  color: #111111;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  font-family: var(--font-inter);
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.ctaPrimary:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+.ctaSecondary {
+  background-color: transparent;
+  color: #d4f74d;
+  border: 2px solid #d4f74d;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  font-family: var(--font-inter);
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  transition: all 0.2s ease;
+}
+
+.ctaSecondary:hover {
+  background-color: rgba(212, 247, 77, 0.1);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .ctaSectionDark {
+    padding: 6rem 2rem;
+  }
+  
+  .ctaTitle {
+    font-size: 2.5rem;
+  }
+  
+  .ctaButtons {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .ctaPrimary, .ctaSecondary {
+    width: 100%;
+    justify-content: center;
+  }
+}
